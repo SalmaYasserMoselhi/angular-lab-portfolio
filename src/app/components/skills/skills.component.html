@@ -1,0 +1,25 @@
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">My Skills</h2>
+
+    <div class="row">
+      <div class="col-md-8 mx-auto">
+        @for (skill of skills; track skill.name) {
+          <div class="mb-4">
+            <div class="d-flex justify-content-between mb-1">
+              <span class="fw-bold">{{ skill.name }}</span>
+              <span>{{ skill.percent }}%</span>
+            </div>
+            <div class="progress">
+              <div
+                class="progress-bar bg-success"
+                role="progressbar"
+                [style.width.%]="skill.percent"
+              ></div>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

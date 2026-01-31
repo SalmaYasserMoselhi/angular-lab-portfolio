@@ -1,0 +1,21 @@
+<footer class="py-5 bg-dark text-white">
+  <div class="container text-center">
+    <h3 class="mb-4">Contact Me</h3>
+
+    <p class="mb-4">
+      <a href="mailto:{{ email }}" class="text-white text-decoration-none">
+        <i class="fas fa-envelope me-2"></i>{{ email }}
+      </a>
+    </p>
+
+    <div class="mb-4">
+      @for (link of socialLinks; track link.icon) {
+        <a [href]="link.url" target="_blank" class="text-white fs-4 mx-2">
+          <i [class]="link.icon"></i>
+        </a>
+      }
+    </div>
+
+    <p class="text-muted small mb-0">&copy; 2025 Salma Yasser</p>
+  </div>
+</footer>
